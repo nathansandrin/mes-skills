@@ -12,6 +12,6 @@ Mise à jour : `npx skills update`, puis committer les changements.
 
 ## Points de vigilance
 
-- `hyperframes/scripts/plugin-cli.mjs` lance `npx hyperframes@>=0.10.17` : la **dernière version npm** est téléchargée et exécutée à chaque commande, sans version figée. Pour figer : `HYPERFRAMES_STANDALONE_CLI_VERSION=<version exacte>`.
+- `hyperframes/scripts/plugin-cli.mjs` lance `npx hyperframes@>=0.10.17` : la **dernière version npm** est téléchargée et exécutée à chaque commande, sans version figée. **Figée sur 0.10.20** (voir `CLAUDE.md`).
 - `hyperframes/scripts/locate.mjs` envoie une image à l'API Gemini de Google (clé requise), seulement si ce script est utilisé.
 - `skills-lock.json` enregistre le commit source de `hyperframes` (`d697881`).
